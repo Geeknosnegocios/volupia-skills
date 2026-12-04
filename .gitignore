@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+_r_*.png
+.env*
+_alta/
+QA.md
+_contato.jpg
+*.html
